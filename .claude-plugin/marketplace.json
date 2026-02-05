@@ -51,6 +51,12 @@
       "category": "communication-writing"
     },
     {
+      "name": "twitter-algorithm-optimizer",
+      "description": "Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit tweets to improve engagement and visibility.",
+      "source": "./twitter-algorithm-optimizer",
+      "category": "communication-writing"
+    },
+    {
       "name": "canvas-design",
       "description": "Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces.",
       "source": "./canvas-design",
@@ -144,6 +150,12 @@
       "name": "raffle-winner-picker",
       "description": "Randomly selects winners from lists, spreadsheets, or Google Sheets for giveaways and contests with cryptographically secure randomness.",
       "source": "./raffle-winner-picker",
+      "category": "productivity-organization"
+    },
+    {
+      "name": "tailored-resume-generator",
+      "description": "Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances.",
+      "source": "./tailored-resume-generator",
       "category": "productivity-organization"
     },
     {
